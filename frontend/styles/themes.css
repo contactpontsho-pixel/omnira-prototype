@@ -1,0 +1,13 @@
+[data-theme="light"] {
+  --bg: var(--warm-white);
+  --bg-panel: var(--pure-white);
+  --bg-elevated: #FFFFFF;
+  --text: var(--dark-ink);
+  --text-muted: #5A5A66;
+  --border: #E4E4EA;
+  --shadow-soft: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+[data-accent="red"]    { --accent: var(--signal); }
+[data-accent="orange"] { --accent: var(--ember); }
+[data-accent="violet"] { --accent: #8B5CF6; }

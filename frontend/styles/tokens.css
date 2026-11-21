@@ -1,0 +1,47 @@
+:root {
+  /* Colour */
+  --obsidian: #0A0A0C;
+  --charcoal: #17171B;
+  --graphite: #25252B;
+  --ember: #FF6A24;
+  --signal: #F04438;
+  --warm-white: #F6F6F8;
+  --pure-white: #FFFFFF;
+  --dark-ink: #17171B;
+
+  /* Semantic (dark default) */
+  --bg: var(--obsidian);
+  --bg-panel: var(--charcoal);
+  --bg-elevated: var(--graphite);
+  --text: #F2F2F5;
+  --text-muted: #A0A0AA;
+  --border: #2E2E36;
+  --accent: var(--ember);
+  --danger: var(--signal);
+
+  /* Spacing */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px;
+  --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 48px;
+
+  /* Radius */
+  --r-sm: 6px; --r-md: 10px; --r-lg: 16px; --r-full: 999px;
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+  --dur-hero: 600ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-decelerate: cubic-bezier(0.0, 0.0, 0.2, 1);
+  --spring-soft: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --spring-snappy: cubic-bezier(0.22, 1.2, 0.36, 1);
+
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --fs-sm: 13px; --fs-base: 15px; --fs-lg: 18px; --fs-xl: 24px; --fs-2xl: 32px;
+
+  /* Shadow */
+  --shadow-soft: 0 4px 20px rgba(0,0,0,0.35);
+  --shadow-ember: 0 0 24px rgba(255,106,36,0.35);
+}

@@ -1,0 +1,26 @@
+.app {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  grid-template-rows: 56px 1fr;
+  grid-template-areas: "sidebar topbar" "sidebar main";
+  height: 100vh;
+}
+.sidebar { grid-area: sidebar; background: var(--bg-panel); border-right: 1px solid var(--border); padding: var(--sp-4); }
+.brand { display: flex; align-items: center; gap: var(--sp-2); font-weight: 700; letter-spacing: 0.08em; margin-bottom: var(--sp-6); }
+.nav { display: flex; flex-direction: column; gap: var(--sp-1); }
+.nav-item {
+  text-align: left; padding: var(--sp-3) var(--sp-4);
+  background: transparent; border: 0; border-radius: var(--r-md);
+  color: var(--text-muted);
+  transition: background var(--dur-fast), color var(--dur-fast);
+}
+.nav-item:hover { background: var(--bg-elevated); color: var(--text); }
+.nav-item.active { background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); }
+
+.topbar {
+  grid-area: topbar; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 var(--sp-5); border-bottom: 1px solid var(--border); background: var(--bg-panel);
+}
+.main { grid-area: main; overflow: auto; padding: var(--sp-6); }
+.view { display: none; }
+.view.active { display: block; animation: fadeUp var(--dur-slow) var(--ease-standard); }

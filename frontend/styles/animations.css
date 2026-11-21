@@ -1,0 +1,29 @@
+@keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes toastIn { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: none; } }
+@keyframes checkPop { 0% { transform: scale(0.4); } 60% { transform: scale(1.2); } 100% { transform: scale(1); } }
+@keyframes shimmer { 0% { background-position: -400px 0; } 100% { background-position: 400px 0; } }
+@keyframes pulseEmber {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 45%, transparent); }
+  50% { box-shadow: 0 0 0 8px color-mix(in srgb, var(--accent) 0%, transparent); }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--bg-elevated) 25%, var(--bg-panel) 50%, var(--bg-elevated) 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: var(--r-md);
+  height: 16px;
+}
+.thinking { animation: pulseEmber 1.4s ease-in-out infinite; border-radius: var(--r-full); }
+
+/* Launch */
+.launch {
+  position: fixed; inset: 0; z-index: 1000;
+  display: grid; place-items: center; gap: var(--sp-3);
+  background: var(--obsidian); color: #fff;
+  transition: opacity var(--dur-hero) var(--ease-standard);
+}
+.launch.hidden { opacity: 0; pointer-events: none; }
+.launch-wordmark { font-size: var(--fs-2xl); letter-spacing: 0.4em; animation: fadeUp var(--dur-hero) var(--ease-decelerate); }
+.launch-tagline { color: #A0A0AA; font-size: var(--fs-sm); letter-spacing: 0.2em; animation: fadeUp var(--dur-hero) 200ms both; }
+.launch-skip { position: absolute; bottom: 32px; right: 32px; background: transparent; border: 1px solid #333; color: #888; padding: 8px 16px; border-radius: 8px; }
